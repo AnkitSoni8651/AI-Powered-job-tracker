@@ -31,12 +31,12 @@ echo.
 cd /d "c:\Users\aadiv\OneDrive\Desktop\AI -POWERED JOB TRACKER"
 
 echo Starting backend server (port 5000)...
-start "Backend Server" cmd /k "cd /d c:\Users\aadiv\OneDrive\Desktop\AI -POWERED JOB TRACKER\server && npm run dev"
+start "Backend Server" cmd /k "cd /d ""c:\Users\aadiv\OneDrive\Desktop\AI -POWERED JOB TRACKER\server"" && npm run dev"
 
 timeout /t 3 /nobreak
 
 echo Starting frontend server (port 5173)...
-start "Frontend Server" cmd /k "cd /d c:\Users\aadiv\OneDrive\Desktop\AI -POWERED JOB TRACKER && npm run dev"
+start "Frontend Server" cmd /k "cd /d ""c:\Users\aadiv\OneDrive\Desktop\AI -POWERED JOB TRACKER"" && npm run dev"
 
 echo.
 echo ============================================
